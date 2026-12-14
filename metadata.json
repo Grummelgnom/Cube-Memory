@@ -1,0 +1,8 @@
+{
+  "name": "Cube Memory",
+  "description": "Rundenbasiertes 3D-Multiplayer-Gedächtnisspiel mit Licht-Progression in einer dunklen Halbkugel-Kulisse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
